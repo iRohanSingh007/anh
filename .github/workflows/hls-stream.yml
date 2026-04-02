@@ -26,8 +26,8 @@ jobs:
           python3 - <<'EOF'
           import subprocess, time
 
-          STREAM_INPUT = "http://axycuxdy.bstream.me:80/live/YE9BQM8/4WTN897/1090636.m3u8"
-          RTMP_OUTPUT = "rtmps://dc5-1.rtmp.t.me/s/2705083731:Fx-gb8tJpJChBZxlEx9e9w"
+          STREAM_INPUT = "https://ranapk.online/starshare/play3.php?id=98866"
+          RTMP_OUTPUT = "rtmp://global-live.mux.com:5222/app/313f54bc-cf5b-9f16-7219-ba6892884268"
 
           def start_stream():
             return subprocess.Popen([
