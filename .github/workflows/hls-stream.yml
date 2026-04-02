@@ -26,8 +26,8 @@ jobs:
           python3 - <<'EOF'
           import subprocess, time
 
-          STREAM_INPUT = "http://206.212.244.192/4359524542/9224074379/291567"
-          RTMP_OUTPUT = "rtmp://global-live.mux.com:5222/app/313f54bc-cf5b-9f16-7219-ba6892884268"
+          STREAM_INPUT = "http://x96.us:8880/live/739527487506/TVSTARIPTV/179338.ts"
+          RTMP_OUTPUT = "rtmp://global-live.mux.com:5222/app/d3616271-5111-0ef5-6aef-ea31c8657394"
 
           def start_stream():
             return subprocess.Popen([
